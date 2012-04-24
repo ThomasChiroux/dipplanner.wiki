@@ -1,5 +1,8 @@
+Reference used for programming and understand algorythms
+========================================================
+
 Decompression
-=============
+-------------
 
 Bühlmann
 --------
