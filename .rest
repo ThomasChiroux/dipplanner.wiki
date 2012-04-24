@@ -1,8 +1,11 @@
+Reference used for programming and understand algorythms
+========================================================
+
 Decompression
-=============
+-------------
 
 Bühlmann
---------
+********
 
 EN
 ^^
@@ -20,7 +23,7 @@ FR
 * attachment:comprendre_les_M_values_V01.pdf
 
 Goldman
--------
+*******
 
 * http://www.chemistry.uoguelph.ca/goldman/
 
@@ -32,20 +35,20 @@ pdf:
 * attachment:Saul_Goldman_J_Appl_Physiol_103_484-493.pdf
 
 oxygen toxicity
-===============
+---------------
 
 * www.ddplan.com/reference/cns.pdf
 * Repex : attachment:tolerating_exposure_to_high_oxygen_levels.PDF 
 * http://jap.physiology.org/content/92/1/248.full
 
 UDDF
-====
+----
 
 * http://www.streit.cc/dive/page29/page29.html
 * http://www.streit.cc/extern/uddf30zeta/en/index.html
 ** [[remarks to uddf30zeta]]
 
 tools
-=====
+-----
 
 * http://web.mac.com/cobber/Trimix/tools.htm
