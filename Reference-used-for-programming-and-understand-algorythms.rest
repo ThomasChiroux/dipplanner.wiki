@@ -5,10 +5,10 @@ Decompression
 -------------
 
 Bühlmann
---------
+^^^^^^^^ 
 
 EN
-^^
+""
 
 * www.ddplan.com/reference/mvalues.pdf
 * http://www.dirdiver.co.uk/index.php?option=com_content&task=view&id=66&Itemid=47
@@ -17,18 +17,18 @@ EN
 * http://www.streit.cc/dive/page21/page15.html
 
 FR
-^^
+""
 
 * attachment:mf2-elements-de-calcul-pour-l-elaboration-d-un-logiciel-de-decompression.pdf
 * attachment:comprendre_les_M_values_V01.pdf
 
 Goldman
--------
+^^^^^^^
 
 * http://www.chemistry.uoguelph.ca/goldman/
 
 pdf:
-^^^^
+""""
 
 * attachment:Saul_Goldman_DCS_ARTICLE.pdf
 * attachment:Saul_Goldman_APPENDICES.pdf
