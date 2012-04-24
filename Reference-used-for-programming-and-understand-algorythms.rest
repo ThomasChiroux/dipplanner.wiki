@@ -1,0 +1,51 @@
+Decompression
+=============
+
+Bühlmann
+--------
+
+EN
+^^
+
+* www.ddplan.com/reference/mvalues.pdf
+* http://www.dirdiver.co.uk/index.php?option=com_content&task=view&id=66&Itemid=47
+
+* http://www.decompression.org/baker/home.htm
+* http://www.streit.cc/dive/page21/page15.html
+
+FR
+^^
+
+* attachment:mf2-elements-de-calcul-pour-l-elaboration-d-un-logiciel-de-decompression.pdf
+* attachment:comprendre_les_M_values_V01.pdf
+
+Goldman
+-------
+
+* http://www.chemistry.uoguelph.ca/goldman/
+
+pdf:
+^^^^
+
+* attachment:Saul_Goldman_DCS_ARTICLE.pdf
+* attachment:Saul_Goldman_APPENDICES.pdf
+* attachment:Saul_Goldman_J_Appl_Physiol_103_484-493.pdf
+
+oxygen toxicity
+===============
+
+* www.ddplan.com/reference/cns.pdf
+* Repex : attachment:tolerating_exposure_to_high_oxygen_levels.PDF 
+* http://jap.physiology.org/content/92/1/248.full
+
+UDDF
+====
+
+* http://www.streit.cc/dive/page29/page29.html
+* http://www.streit.cc/extern/uddf30zeta/en/index.html
+** [[remarks to uddf30zeta]]
+
+tools
+=====
+
+* http://web.mac.com/cobber/Trimix/tools.htm
