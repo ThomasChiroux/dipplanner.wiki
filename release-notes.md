@@ -1,5 +1,5 @@
 * Release Notes v0.1
-* * Same 'base' functionnality as MVPlan (v1.5):
+** Same 'base' functionnality as MVPlan (v1.5):
 * * * buhlmann ZH-L16B
 * * * mv-value gradient conservatism (adjustable)
 * * * oxygen toxicity (OTU and CNS) calculation
