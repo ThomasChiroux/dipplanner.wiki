@@ -13,6 +13,7 @@ Viennent ensuite l'internationalisation et des fonctions d'import/export en util
 Par la suite (mais ce sera hors du sprint, celui-ci pouvant peut-être permettre de trouver quelques contributeurs motivés) les évolutions retourneront du côté plongée avec l'ajout de nouveaux algorithmes (VPM en particulier, dont certains codes d'origine existent en fortran)
 
 ### Participants:
+[Editez cette page pour ajouter votre nom ici si vous souhaitez participer]
 
 * Thomas Chiroux
 
