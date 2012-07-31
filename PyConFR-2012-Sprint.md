@@ -6,7 +6,7 @@
 
 ### Tâches:
 
-* GUI (Issue [#21](https://github.com/ThomasChiroux/dipplanner/issues/21) )
+* GUI (Issue [#21](https://github.com/ThomasChiroux/dipplanner/issues/21))
 * UDDF import/export (Issue [#4](https://github.com/ThomasChiroux/dipplanner/issues/21))
 * i18n (Issue [#23](https://github.com/ThomasChiroux/dipplanner/issues/21))
  
