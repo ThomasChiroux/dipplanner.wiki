@@ -7,7 +7,7 @@ Par rapport aux collègues libres (ou gratuits), il dispose déjà d'un niveau f
 L'objet du sprint est donc de le rendre plus mainstream
 
 Le point primordial est l'ajout d'une GUI (aujourd'hui dipplanner est uniquement en ligne de commande).
-Viennent ensuite l'internationalisation et des fonctions d'import/export (import surtout) en utilisant des formats normalisés.
+Viennent ensuite l'internationalisation et des fonctions d'import/export en utilisant des formats normalisés.
 (voir plus bas pour plus de détail).
 
 Par la suite (mais ce sera hors du sprint, celui-ci pouvant peut-être permettre de trouver quelques contributeurs motivés) les évolutions retourneront du côté plongée avec l'ajout de nouveaux algorithmes (VPM en particulier, dont certains codes d'origine existent en fortran)
