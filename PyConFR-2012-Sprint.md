@@ -1,6 +1,6 @@
 ## Ceci est la page pour le sprint de PyConFR 2012 (13 et/ou 14 Septembre 2012)
 
-Comme expliqué dans le projet dipplanner est un outils de plannification de plongées, développé en python.
+Comme expliqué dans le projet dipplanner est un outil de plannification de plongées, développé en python.
 L'objectif moyen/long terme est d'en faire une réélle référence en plannification de plognée, y compris bien sûr par rapport aux ténors (propriétaires et payants) du marché.
 Par rapport aux collègues libres (ou gratuits), il dispose déjà d'un niveau fonctionnel (d'un point de vue technique plongée) assez élevé, mais il manque certains élément primordiaux pour le rendre utilisable par des gens "normaux" (c'est à dire non informaticiens :-))
 
