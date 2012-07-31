@@ -23,7 +23,7 @@ Par la suite (mais ce sera hors du sprint, celui-ci pouvant peut-être permettre
 L'idée est de développer une GUI la plus universelle possible tout en essayant de garder un seul développement : web, linux, macos, windows.
 Une possibilité est d'utiliser un micro framework web (web.py, flask ou autre, à définir en début de sprint) qui permettrait de s'héberger pour en faire un site web et aussi de le lancer en local (un package qui lancerait le micro serveur en local et invoquerait le navigateur par defaut vers un localhost).
 Il serait intéressant de servir du pur json et d'avoir une appli purement javascript, ce qui garderait également la possibilité de faire d'autres gui utilisant la même interface json.
-[ce sont des pistes, a confirmer en début de sprint]
+[ce sont des pistes, a confirmer en début de sprint ; dipplaner utilise déjà jinja2 pour les sorties des calculs en ligne de commande]
 
 * UDDF import/export (Issue [#4](https://github.com/ThomasChiroux/dipplanner/issues/21))
 UDDF est un format complet / complexe qui comprends une partie plannification de plongée. L'idée est d'automatiser l'import et de transformer le fichier XML d'entrée en objets dipplanner afin de lancer ensuite les plannifications. 
