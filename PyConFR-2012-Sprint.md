@@ -21,7 +21,7 @@ Par la suite (mais ce sera hors du sprint, celui-ci pouvant peut-être permettre
 
 * GUI (Issue [#21](https://github.com/ThomasChiroux/dipplanner/issues/21))
 L'idée est de développer une GUI la plus universelle possible tout en essayant de garder un seul développement : web, linux, macos, windows.
-Une possibilité est d'utiliser un micro framework web (web.py, flask, bottle, pyramid ou autre, à définir en début de sprint) qui permettrait de s'héberger pour en faire un site web et aussi de le lancer en local (un package qui lancerait le micro serveur en local et invoquerait le navigateur par defaut vers un localhost).
+Une possibilité est d'utiliser un micro framework web (flask, bottle ou autre, à définir en début de sprint) qui permettrait de s'héberger pour en faire un site web et aussi de le lancer en local (un package qui lancerait le micro serveur en local et invoquerait le navigateur par defaut vers un localhost).
 Il serait intéressant de servir du pur json et d'avoir une appli purement javascript, ce qui garderait également la possibilité de faire d'autres gui utilisant la même interface json.
 [ce sont des pistes, a confirmer en début de sprint ; dipplaner utilise déjà jinja2 pour les sorties des calculs en ligne de commande]
 
