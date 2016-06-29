@@ -19,8 +19,8 @@ EN
 FR
 ""
 
-* attachment:mf2-elements-de-calcul-pour-l-elaboration-d-un-logiciel-de-decompression.pdf
-* attachment:comprendre_les_M_values_V01.pdf
+* https://github.com/ThomasChiroux/dipplanner/blob/master/doc/reference/mf2-elements-de-calcul-pour-l-elaboration-d-un-logiciel-de-decompression.pdf
+* https://github.com/ThomasChiroux/dipplanner/blob/master/doc/reference/m-values_fr.pdf
 
 Goldman
 ^^^^^^^
