@@ -39,8 +39,8 @@ pdf:
 oxygen toxicity
 ---------------
 
-* www.ddplan.com/reference/cns.pdf
-* Repex : attachment:tolerating_exposure_to_high_oxygen_levels.PDF 
+* www.ddplan.com/reference/cns.pdf [archive: https://github.com/ThomasChiroux/dipplanner/blob/master/doc/reference/cns.pdf]
+* Repex: https://github.com/ThomasChiroux/dipplanner/blob/master/doc/reference/repex_tolerating_exposure_to_high_oxygen_levels.pdf 
 * http://jap.physiology.org/content/92/1/248.full [archive: https://github.com/ThomasChiroux/dipplanner/blob/master/doc/reference/Modeling_pulmonary_and_CNS_O2_toxicity_and_estimation_of_parameters_for_humans.pdf]
 
 UDDF
