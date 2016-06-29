@@ -11,10 +11,10 @@ EN
 ""
 
 * http://www.ddplan.com/reference/mvalues.pdf
-* http://www.dirdiver.co.uk/index.php?option=com_content&task=view&id=66&Itemid=47
+* [Broken] http://www.dirdiver.co.uk/index.php?option=com_content&task=view&id=66&Itemid=47
 
-* http://www.decompression.org/baker/home.htm
-* http://www.streit.cc/dive/page21/page15.html
+* [Broken] http://www.decompression.org/baker/home.htm
+* [Broken] http://www.streit.cc/dive/page21/page15.html
 
 FR
 ""
