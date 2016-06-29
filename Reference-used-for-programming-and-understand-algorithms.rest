@@ -10,7 +10,7 @@ Bühlmann
 EN
 ""
 
-* www.ddplan.com/reference/mvalues.pdf
+* http://www.ddplan.com/reference/mvalues.pdf
 * http://www.dirdiver.co.uk/index.php?option=com_content&task=view&id=66&Itemid=47
 
 * http://www.decompression.org/baker/home.htm
@@ -59,3 +59,4 @@ other refs
 ----------
 
 * http://www.marinventure.ca/marinventure.asp?no=30075
+* http://www.gue.com/files/Standards_and_Procedures/SOP_Manual_Ver2.0.2.pdf
