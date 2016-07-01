@@ -70,4 +70,4 @@ other refs
 ----------
 
 * http://www.marinventure.ca/marinventure.asp?no=30075
-* http://www.gue.com/files/Standards_and_Procedures/SOP_Manual_Ver2.0.2.pdf
+* http://www.gue.com/files/Standards_and_Procedures/SOP_Manual_Ver2.0.2.pdf (`archive <https://github.com/ThomasChiroux/dipplanner/blob/master/doc/reference/GUE_SOP_Manual_Ver2.0.2.pdf>`_)
