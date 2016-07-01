@@ -25,14 +25,15 @@ FR
 * `comprendre les M values (fr) <https://github.com/ThomasChiroux/dipplanner/blob/master/doc/reference/m-values_fr.pdf>`_
 
 VPM
----
+^^^
 
 * `VPM by By Dan Reinders <https://github.com/ThomasChiroux/dipplanner/blob/master/doc/reference/deco_vpm_reinders.pdf>`_
 
 RGBM
-----
+^^^^
 
 * `ABYSS/REDUCED GRADIENT BUBBLE MODEL by Bruce R. Wienke <https://github.com/ThomasChiroux/dipplanner/blob/master/doc/reference/deco_weinke_rgbm.pdf>`_
+
 Goldman
 ^^^^^^^
 
